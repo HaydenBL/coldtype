@@ -68,7 +68,9 @@ class WinmanGLFWSkiaBackground(WinmanPassthrough):
         glfw.make_context_current(window)
 
         self.context = skia.GrDirectContext.MakeGL()
-    
+        self.primary_monitor = None
+        self.primary_monitor_rect = None
+
     def reset_extent(self, extent):
         pass
 
